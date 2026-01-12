@@ -127,12 +127,12 @@ All intermediate results and the final stitched image are saved in the build/ di
 
 The pipeline generates:
 
-Undistorted camera images
+- Undistorted camera images
 
-Marker detection debug images
+- Marker detection debug images
 
-Individual bird’s-eye projections
+- Individual bird’s-eye projections
 
-Final stitched 360° surround view with vehicle overlay
+- Final stitched 360° surround view with vehicle overlay
 
 These outputs help validate calibration accuracy and seam alignment.
